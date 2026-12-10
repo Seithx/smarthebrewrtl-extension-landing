@@ -24,15 +24,17 @@
       "https://seithx.github.io"
     ]
   },
-  "description": "Chrome extension to fix Hebrew text input in AI chat interfaces like ChatGPT, Claude, and Gemini.",
-  "image": "https://seithx.github.io/smarthebrewrtl-extension-landing/preview.png"
+  "description": "Chrome extension that fixes Hebrew right-to-left text in AI chats like ChatGPT, Claude, Google AI Studio and NotebookLM, without breaking the page layout.",
+  "softwareVersion": "2.2.5",
+  "downloadUrl": "https://chromewebstore.google.com/detail/mceaejlgpljlmfmejpgfjmpolkehippf",
+  "image": "https://seithx.github.io/smarthebrewrtl-extension-landing/og-image.png"
 }
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Smart Hebrew RTL - Fix Hebrew Typing in AI Chats</title>
-<meta name="description" content="Free Chrome extension by Asaf Lecht to fix Hebrew RTL text issues in ChatGPT, Claude AI, and Gemini. Zero data collection, 100% local processing.">
-<meta name="keywords" content="Smart Hebrew RTL, Asaf Lecht, Hebrew Chrome extension, RTL fix, ChatGPT Hebrew, Claude Hebrew, Gemini Hebrew, Hebrew typing fix, right to left, Chrome Web Store">
+<meta name="description" content="Free Chrome extension by Asaf Lecht to fix Hebrew RTL text issues in ChatGPT, Claude, Google AI Studio and NotebookLM. Zero data collection, 100% local processing.">
+<meta name="keywords" content="Smart Hebrew RTL, Asaf Lecht, Hebrew Chrome extension, RTL fix, ChatGPT Hebrew, Claude Hebrew, NotebookLM Hebrew, AI Studio Hebrew, Hebrew typing fix, right to left, Chrome Web Store">
     
     <link rel="canonical" href="https://seithx.github.io/smarthebrewrtl-extension-landing/">
     <meta property="og:url" content="https://seithx.github.io/smarthebrewrtl-extension-landing/">
@@ -48,7 +50,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://seithx.github.io/smarthebrewrtl-extension-landing/">
     <meta name="twitter:title" content="Smart Hebrew RTL - Fix Hebrew Typing in AI Chats">
-    <meta name="twitter:description" content="Fix Hebrew typing direction in ChatGPT, Claude, Gemini, and more instantly. Stop struggling with backward punctuation and broken layouts.">
+    <meta name="twitter:description" content="Fix Hebrew typing direction in ChatGPT, Claude, NotebookLM and more instantly. Stop struggling with backward punctuation and broken layouts.">
     <meta name="twitter:image" content="https://seithx.github.io/smarthebrewrtl-extension-landing/og-image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -290,6 +292,29 @@
         .cta-secondary {
             color: var(--gray-600);
             font-size: 0.875rem;
+        }
+
+        .social-proof {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1.25rem;
+            font-size: 0.875rem;
+            color: var(--gray-600);
+        }
+
+        .social-proof .stars {
+            color: #f5b301;
+            letter-spacing: 1px;
+        }
+
+        .social-proof strong {
+            color: var(--dark);
+        }
+
+        .social-proof .sep {
+            color: var(--gray-400);
         }
 
         /* Hero Visual */
@@ -886,18 +911,16 @@
             </div>
             <h1>Fix Hebrew Typing in <span class="gradient-text">AI Chats</span> Instantly</h1>
             <p class="hero-description">
-                Stop struggling with backward punctuation and broken layouts. Smart Hebrew RTL brings the native Windows typing experience to ChatGPT, Claude, Gemini, and more.
+                Stop struggling with backward punctuation and broken layouts. Smart Hebrew RTL brings the native Windows typing experience to ChatGPT, Claude, NotebookLM, and more.
             </p>
             <div class="platforms">
                 <span class="platform-tag">ChatGPT</span>
                 <span class="platform-tag">Claude</span>
-                <span class="platform-tag">Gemini</span>
+                <span class="platform-tag">Google AI Studio</span>
                 <span class="platform-tag">NotebookLM</span>
-                <span class="platform-tag">Perplexity</span>
-                <span class="platform-tag">Copilot</span>
-                <span class="platform-tag">Loveable</span>
+                <span class="platform-tag">Lovable</span>
                 <span class="platform-tag">Base44</span>
-                <span class="platform-tag">+ more</span>
+                <span class="platform-tag">Monday.com</span>
             </div>
             <div class="cta-group">
                 <a href="https://chromewebstore.google.com/detail/mceaejlgpljlmfmejpgfjmpolkehippf?utm_source=item-share-cb" class="cta-primary" id="download">
@@ -911,6 +934,12 @@
                     Add to Chrome — Free
                 </a>
                 <span class="cta-secondary">Free & Open Source</span>
+            </div>
+            <div class="social-proof">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span><strong>5.0</strong> on the Chrome Web Store</span>
+                <span class="sep">·</span>
+                <span><strong>700</strong> users</span>
             </div>
         </div>
         <div class="hero-visual">
@@ -985,7 +1014,17 @@
             <div class="feature-card">
                 <div class="feature-icon blue">✏️</div>
                 <h3>Smart Input RTL</h3>
-                <p>Other RTL tools set dir="auto" on textareas which breaks mixed lines. We fix the unicode-bidi bug so "Snapshots יומיים" renders correctly even when starting with English.</p>
+                <p>Hebrew you type in the Claude.ai and ChatGPT chat boxes aligns right. Mixed lines like "Snapshots יומיים" render correctly even when they start with English, and Hebrew menu and dialog options flip too.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon green">⚡</div>
+                <h3>Real-Time Streaming</h3>
+                <p>Hebrew is detected while the AI is still answering, with no LTR-to-RTL jump. Answers that start in English and switch to Hebrew mid-stream flip correctly, and links or emails don't confuse detection.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon purple">🎛️</div>
+                <h3>Per-Site Toggle</h3>
+                <p>Turn RTL on or off for each supported site from the extension popup. Fast on long conversations, with no page freezes.</p>
             </div>
         </div>
     </section>
